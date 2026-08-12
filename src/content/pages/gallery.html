@@ -1,0 +1,106 @@
+---
+title: "Asphalt Paving Project Gallery | Coopers Asphalt LLC"
+description: "View completed projects from Coopers Asphalt LLC, including asphalt paving, driveways, parking areas, sealcoating, tar & chip, and recycled asphalt millings across Northeast Pennsylvania."
+permalink: "/gallery/"
+---
+
+{% extends "layouts/base.html" %}
+
+{% block head %}
+    <link rel="preload" as="image" href="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 640, height: 600 }) | avif %}"/>
+    <link rel="preload" as="image" href="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 482, height: 536 }) | avif %}"/>
+    <link rel="stylesheet" href="/assets/css/gallery.css">
+{% endblock %}
+
+{% block body %}
+
+   <!-- ============================================ -->
+<!--                     CTA                      -->
+<!-- ============================================ -->
+
+<section id="cta-1071">
+    <div class="cs-container">
+        <div class="cs-content">
+            <div class="cs-flex">
+                <span class="cs-topper">Get Our Services</span>
+                <h2 class="cs-title">Let’s Get You Back On The Road Faster. Schedule Now!</h2>
+            </div>
+            <div class="cs-button-box">
+                <a href="" class="cs-button-solid">Schedule Our Services</a>
+                <a href="" class="cs-button-transparent">Contact Us</a>
+            </div>
+        </div>
+    </div>
+    <picture class="cs-background">
+        <!--Mobile Image-->
+        <source media="(max-width: 600px)" srcset="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/misc/banner.webp">
+        <!--Tablet and above Image-->
+        <source media="(min-width: 601px)" srcset="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/misc/banner.webp">
+        <img loading="lazy" decoding="async" src="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/misc/banner.webp" alt="mechanic" width="1280" height="568">
+    </picture>
+</section>
+                                
+
+    <!-- ============================================ -->
+<!--                  Gallery                     -->
+<!-- ============================================ -->
+
+<section id="gallery-42">
+    <div class="cs-container">
+        <div class="cs-content">
+            <div class="cs-flex">
+                <span class="cs-topper">Our Portfolio</span>
+                <h2 class="cs-title">See The Difference Quality Paving Makes</h2>
+            </div>
+            <div class="cs-flex">
+                <p class="cs-text">
+Browse completed asphalt paving, sealcoating, tar & chip, and recycled asphalt millings projects from Coopers Asphalt LLC. From residential driveways to commercial properties and private roads, our gallery showcases the quality, preparation, and finished results we bring to every project.
+                </p>
+                <a aria-label="view more pictures" href="/services/" class="cs-link">
+                    Our Services
+                    <!-- SVG Arrow -->
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M16.01 11H5C4.45 11 4 11.45 4 12C4 12.55 4.45 13 5 13H16.01V14.79C16.01 15.24 16.55 15.46 16.86 15.14L19.64 12.35C19.83 12.15 19.83 11.84 19.64 11.64L16.86 8.84999C16.55 8.52999 16.01 8.75999 16.01 9.19999V11Z" fill="#14142B"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="cs-image-group">
+            <picture class="cs-picture cs-picture-1">
+                <source media="(max-width: 600px)" srcset="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/gallery/galleryFive.webp">
+                <source media="(min-width: 601px)" srcset="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/gallery/galleryFive.webp">
+                <img loading="lazy" decoding="async" src="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/gallery/galleryFive.webp" alt="formerly dress you people outside" width="380" height="271">
+            </picture>
+            <picture class="cs-picture cs-picture-2">
+                <source media="(max-width: 600px)" srcset="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/gallery/galleryFour.webp">
+                <source media="(min-width: 601px)" srcset="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/gallery/galleryFour.webp">
+                <img loading="lazy" decoding="async" src="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/gallery/galleryFour.webp" alt="formal dinner" width="380" height="271">
+            </picture>
+            <picture class="cs-picture cs-picture-3">
+                <source media="(max-width: 600px)" srcset="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/gallery/galleryOne.webp">
+                <source media="(min-width: 601px)" srcset="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/gallery/galleryOne.webp">
+                <img loading="lazy" decoding="async" src="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/gallery/galleryOne.webp" alt="formerly dress you people outside" width="780" height="582">
+            </picture>
+            <picture class="cs-picture cs-picture-4">
+                <source media="(max-width: 600px)" srcset="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/gallery/gallerySix.webp">
+                <source media="(min-width: 601px)" srcset="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/gallery/gallerySix.webp">
+                <img loading="lazy" decoding="async" src="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/gallery/gallerySix.webp" alt="recital" width="780" height="582">
+            </picture>
+            <picture class="cs-picture cs-picture-5">
+                <source media="(max-width: 600px)" srcset="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/gallery/galleryThree.webp">
+                <source media="(min-width: 601px)" srcset="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/gallery/galleryThree.webp">
+                <img loading="lazy" decoding="async" src="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/gallery/galleryThree.webp" alt="formal evening" width="380" height="271">
+            </picture>
+            <picture class="cs-picture cs-picture-6">
+                <source media="(max-width: 600px)" srcset="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/gallery/galleryTwo.webp">
+                <source media="(min-width: 601px)" srcset="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/gallery/galleryTwo.webp">
+                <img loading="lazy" decoding="async" src="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/gallery/galleryTwo.webp" alt="formal dinner" width="380" height="271">
+            </picture>
+        </div>
+    </div>
+</section>
+                                
+
+    {% include 'sections/cta.html' %}
+
+{% endblock %}

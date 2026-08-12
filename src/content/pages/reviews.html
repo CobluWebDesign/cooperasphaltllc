@@ -1,6 +1,6 @@
 ---
-title: "Reviews | Code Stitch Web Designs"
-description: "Meta description for the page"
+title: "Asphalt Paving Reviews | Coopers Asphalt LLC"
+description: "Read customer reviews for Coopers Asphalt LLC and see why homeowners and property owners across Northeast Pennsylvania trust our team for asphalt paving, sealcoating, tar & chip, and more."
 permalink: "/reviews/"
 ---
 
@@ -12,180 +12,293 @@ permalink: "/reviews/"
 
 {% block body %}
 
-    <!-- ============================================ -->
-    <!--                   Banner                     -->
-    <!-- ============================================ -->
+<!-- ============================================ -->
+<!--                     CTA                      -->
+<!-- ============================================ -->
 
-    <div id="banner-310">
-        <div class="cs-container">
-            <span class="cs-int-title">Reviews</span>
-            <div class="cs-breadcrumbs">
-                <a href="/" class="cs-link">Home</a>
-                <a href="/reviews/" class="cs-link cs-active">Reviews</a>
+<section id="cta-1071">
+    <div class="cs-container">
+        <div class="cs-content">
+            <div class="cs-flex">
+                <span class="cs-topper">Get Our Services</span>
+                <h2 class="cs-title">Let’s Get You Back On The Road Faster. Schedule Now!</h2>
+            </div>
+            <div class="cs-button-box">
+                <a href="" class="cs-button-solid">Schedule Our Services</a>
+                <a href="" class="cs-button-transparent">Contact Us</a>
             </div>
         </div>
-        <!--Background Image-->
-        <picture class="cs-background">
-            <!--Mobile Image-->
-            <source media="(max-width: 600px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 640, height: 600 }) | avif %}" type="image/avif">
-            <source media="(max-width: 600px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 640, height: 600 }) | webp %}" type="image/webp">
-            <source media="(max-width: 600px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 640, height: 600 }) | jpeg %}" type="image/jpeg">
-            <!--Tablet Image-->
-            <source media="(max-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 2048, height: 942 }) | avif %}" type="image/avif">
-            <source media="(max-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 2048, height: 942 }) | webp %}" type="image/webp">
-            <source media="(max-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 2048, height: 942 }) | jpeg %}" type="image/jpeg">
-            <!--Desktop Image-->
-            <source media="(min-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 2500, height: 628 }) | avif %}" type="image/avif">
-            <source media="(min-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 2500, height: 628 }) | webp %}" type="image/webp">
-            <source media="(min-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 2500, height: 628 }) | jpeg %}" type="image/jpeg">
-            <img src="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 2500, height: 628 }) | jpeg %}" alt="library" width="1920" height="482" loading="eager" decoding="async">
-        </picture>
     </div>
+    <picture class="cs-background">
+        <!--Mobile Image-->
+        <source media="(max-width: 600px)" srcset="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/misc/banner.webp">
+        <!--Tablet and above Image-->
+        <source media="(min-width: 601px)" srcset="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/misc/banner.webp">
+        <img loading="lazy" decoding="async" src="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/misc/banner.webp" alt="mechanic" width="1280" height="568">
+    </picture>
+</section>
+                                
 
-    <!-- ============================================ -->
-    <!--                   Reviews                    -->
-    <!-- ============================================ -->
+  <!-- ============================================ -->
+<!--                  Reviews                     -->
+<!-- ============================================ -->
 
-    <section id="reviews-67">
-        <div class="cs-container">
-            <div class="cs-content">
-                <span class="cs-topper">Our Reviews</span>
-                <h2 class="cs-title">Words From Our Customers</h2>
-                <p class="cs-text">
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sit dolor volutpat porttitor sagittis nunc nisl. Sagittis sit pellentesque gravida viverra. Leo ut sed euismod tortor risus et. Ornare non neque, leo, ornare. Lorem ipsum dolor sit amet.
-                </p>
-            </div>
-            <ul class="cs-card-group">
-                <!-- Review 1 -->
-                <li class="cs-item">
-                    <img class="cs-item-img" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/profile.svg" alt="profile picture" width="80" height="80">
-                    <p class="cs-item-text">
-                        Dictum dolor, nullam morbi sem in auctor proin. Consequat dolor habitasse nam sed tempor. Viverra magna pharetra rhoncus, nec sed ullamcorper lectus et. Auctor velit diam fermentum consequat. Feugiat viverra massa urna, volutpat orci imperdiet eget eget. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Inventore, debitis!
-                    </p>
-                    <div class="cs-info">
-                        <div class="cs-flex-group">
-                            <span class="cs-name">Jon Doe</span>
-                            <span class="cs-desc">Homeowner</span>
-                        </div>
-                        <img class="cs-item-stars" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/stars.svg" alt="stars" width="96" height="16">
-                    </div>
-                </li>
-                <!-- Review 2 -->
-                <li class="cs-item">
-                    <img class="cs-item-img" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/profile.svg" alt="profile picture" width="80" height="80">
-                    <p class="cs-item-text">
-                        Dictum dolor, nullam morbi sem in auctor proin. Consequat dolor habitasse nam sed tempor. Viverra magna pharetra rhoncus, nec sed ullamcorper lectus et. Auctor velit diam fermentum consequat. Feugiat viverra massa urna, volutpat orci imperdiet eget eget.
-                    </p>
-                    <div class="cs-info">
-                        <div class="cs-flex-group">
-                            <span class="cs-name">Jon Doe</span>
-                            <span class="cs-desc">Homeowner</span>
-                        </div>
-                        <img class="cs-item-stars" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/stars.svg" alt="stars" width="96" height="16">
-                    </div>
-                </li>
-                <!-- Review 3 -->
-                <li class="cs-item">
-                    <img class="cs-item-img" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/profile.svg" alt="profile picture" width="80" height="80">
-                    <p class="cs-item-text">
-                        Dictum dolor, nullam morbi sem in auctor proin. Consequat dolor habitasse nam sed tempor. Viverra magna pharetra rhoncus, nec sed ullamcorper lectus et. Auctor velit diam fermentum consequat. Feugiat viverra massa urna, volutpat orci imperdiet eget eget.
-                    </p>
-                    <div class="cs-info">
-                        <div class="cs-flex-group">
-                            <span class="cs-name">Jon Doe</span>
-                            <span class="cs-desc">Homeowner</span>
-                        </div>
-                        <img class="cs-item-stars" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/stars.svg" alt="stars" width="96" height="16">
-                    </div>
-                </li>
-                <!-- Review 1 -->
-                <li class="cs-item">
-                    <img class="cs-item-img" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/profile.svg" alt="profile picture" width="80" height="80">
-                    <p class="cs-item-text">
-                        Dictum dolor, nullam morbi sem in auctor proin. Consequat dolor habitasse nam sed tempor. Viverra magna pharetra rhoncus, nec sed ullamcorper lectus et. Auctor velit diam fermentum consequat. Feugiat viverra massa urna, volutpat orci imperdiet eget eget. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Inventore, debitis!
-                    </p>
-                    <div class="cs-info">
-                        <div class="cs-flex-group">
-                            <span class="cs-name">Jon Doe</span>
-                            <span class="cs-desc">Homeowner</span>
-                        </div>
-                        <img class="cs-item-stars" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/stars.svg" alt="stars" width="96" height="16">
-                    </div>
-                </li>
-                <!-- Review 2 -->
-                <li class="cs-item">
-                    <img class="cs-item-img" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/profile.svg" alt="profile picture" width="80" height="80">
-                    <p class="cs-item-text">
-                        Dictum dolor, nullam morbi sem in auctor proin. Consequat dolor habitasse nam sed tempor. Viverra magna pharetra rhoncus, nec sed ullamcorper lectus et. Auctor velit diam fermentum consequat. Feugiat viverra massa urna, volutpat orci imperdiet eget eget.
-                    </p>
-                    <div class="cs-info">
-                        <div class="cs-flex-group">
-                            <span class="cs-name">Jon Doe</span>
-                            <span class="cs-desc">Homeowner</span>
-                        </div>
-                        <img class="cs-item-stars" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/stars.svg" alt="stars" width="96" height="16">
-                    </div>
-                </li>
-                <!-- Review 3 -->
-                <li class="cs-item">
-                    <img class="cs-item-img" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/profile.svg" alt="profile picture" width="80" height="80">
-                    <p class="cs-item-text">
-                        Dictum dolor, nullam morbi sem in auctor proin. Consequat dolor habitasse nam sed tempor. Viverra magna pharetra rhoncus, nec sed ullamcorper lectus et. Auctor velit diam fermentum consequat. Feugiat viverra massa urna, volutpat orci imperdiet eget eget.
-                    </p>
-                    <div class="cs-info">
-                        <div class="cs-flex-group">
-                            <span class="cs-name">Jon Doe</span>
-                            <span class="cs-desc">Homeowner</span>
-                        </div>
-                        <img class="cs-item-stars" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/stars.svg" alt="stars" width="96" height="16">
-                    </div>
-                </li>
-                <!-- Review 1 -->
-                <li class="cs-item">
-                    <img class="cs-item-img" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/profile.svg" alt="profile picture" width="80" height="80">
-                    <p class="cs-item-text">
-                        Dictum dolor, nullam morbi sem in auctor proin. Consequat dolor habitasse nam sed tempor. Viverra magna pharetra rhoncus, nec sed ullamcorper lectus et. Auctor velit diam fermentum consequat. Feugiat viverra massa urna, volutpat orci imperdiet eget eget. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Inventore, debitis!
-                    </p>
-                    <div class="cs-info">
-                        <div class="cs-flex-group">
-                            <span class="cs-name">Jon Doe</span>
-                            <span class="cs-desc">Homeowner</span>
-                        </div>
-                        <img class="cs-item-stars" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/stars.svg" alt="stars" width="96" height="16">
-                    </div>
-                </li>
-                <!-- Review 2 -->
-                <li class="cs-item">
-                    <img class="cs-item-img" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/profile.svg" alt="profile picture" width="80" height="80">
-                    <p class="cs-item-text">
-                        Dictum dolor, nullam morbi sem in auctor proin. Consequat dolor habitasse nam sed tempor. Viverra magna pharetra rhoncus, nec sed ullamcorper lectus et. Auctor velit diam fermentum consequat. Feugiat viverra massa urna, volutpat orci imperdiet eget eget.
-                    </p>
-                    <div class="cs-info">
-                        <div class="cs-flex-group">
-                            <span class="cs-name">Jon Doe</span>
-                            <span class="cs-desc">Homeowner</span>
-                        </div>
-                        <img class="cs-item-stars" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/stars.svg" alt="stars" width="96" height="16">
-                    </div>
-                </li>
-                <!-- Review 3 -->
-                <li class="cs-item">
-                    <img class="cs-item-img" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/profile.svg" alt="profile picture" width="80" height="80">
-                    <p class="cs-item-text">
-                        Dictum dolor, nullam morbi sem in auctor proin. Consequat dolor habitasse nam sed tempor. Viverra magna pharetra rhoncus, nec sed ullamcorper lectus et. Auctor velit diam fermentum consequat. Feugiat viverra massa urna, volutpat orci imperdiet eget eget.
-                    </p>
-                    <div class="cs-info">
-                        <div class="cs-flex-group">
-                            <span class="cs-name">Jon Doe</span>
-                            <span class="cs-desc">Homeowner</span>
-                        </div>
-                        <img class="cs-item-stars" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/stars.svg" alt="stars" width="96" height="16">
-                    </div>
-                </li>
-            </ul>
-            <a href="/contact/" class="cs-button-solid">Get in Touch</a>
+<section id="reviews-567">
+    <div class="cs-container">
+        <div class="cs-content">
+            <span class="cs-topper">Customer Reviews</span>
+            <h2 class="cs-title">Trusted By Homeowners Across Northeast Pennsylvania</h2>
+            <p class="cs-text">
+                From driveway paving and sealcoating to complete asphalt improvements, customers choose Coopers Asphalt LLC for dependable service, professional workmanship, and results built to last.
+            </p>
         </div>
-    </section>
+
+        <!-- Row 1 -->
+        <ul class="cs-card-group">
+            <li class="cs-item">
+                <img class="cs-stars" aria-hidden="true"
+                    src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Reviews/stars3.svg"
+                    decoding="async" alt="5 star review" width="189" height="24">
+
+                <p class="cs-item-text">
+                    We had the pleasure of having Henery randomly stop by after seeing
+                    our driveway was in desperate need to be sealed. He was very
+                    professional and made our driveway look new again! Highly recommended!
+                </p>
+
+                <div class="cs-flex-group">
+                    <picture class="cs-picture">
+                        <img class="cs-profile"
+                            src="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/misc/icons8-google-48.png"
+                            decoding="async" alt="" width="50" height="50" aria-hidden="true">
+                    </picture>
+
+                    <span class="cs-name">
+                        Rob D
+                        <span class="cs-job">Google Review</span>
+                    </span>
+                </div>
+            </li>
+
+            <li class="cs-item">
+                <img class="cs-stars" aria-hidden="true"
+                    src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Reviews/stars3.svg"
+                    decoding="async" alt="5 star review" width="189" height="24">
+
+                <p class="cs-item-text">
+                    Cooper Asphalt never disappoints. They did an outstanding job and
+                    the sealer on the drive makes the driveway look like new. They
+                    pulled back the edges of the grass to give a complete coat to the
+                    edges, blew it completely clean, and then put a heavy coat down.
+                    I would recommend them to anyone needing a driveway or sealcoating.
+                </p>
+
+                <div class="cs-flex-group">
+                    <picture class="cs-picture">
+                        <img class="cs-profile"
+                            src="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/misc/icons8-google-48.png"
+                            decoding="async" alt="" width="50" height="50" aria-hidden="true">
+                    </picture>
+
+                    <span class="cs-name">
+                        Terry Walker
+                        <span class="cs-job">Google Review</span>
+                    </span>
+                </div>
+            </li>
+
+            <li class="cs-item">
+                <img class="cs-stars" aria-hidden="true"
+                    src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Reviews/stars3.svg"
+                    decoding="async" alt="5 star review" width="189" height="24">
+
+                <p class="cs-item-text">
+                    Very happy with the service and outcome of the work that Cooper
+                    Asphalt did on paving my driveway. Highly recommend them and would
+                    use them again. Quick, efficient, professional, and reliable. All
+                    in all, it was a pleasure dealing with this family-run business
+                    from start to finish. I feel confident in recommending them!
+                </p>
+
+                <div class="cs-flex-group">
+                    <picture class="cs-picture">
+                        <img class="cs-profile"
+                            src="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/misc/icons8-google-48.png"
+                            decoding="async" alt="" width="50" height="50" aria-hidden="true">
+                    </picture>
+
+                    <span class="cs-name">
+                        Randi Gelman
+                        <span class="cs-job">Google Review</span>
+                    </span>
+                </div>
+            </li>
+        </ul>
+
+        <!-- Row 2 -->
+        <ul class="cs-card-group">
+            <li class="cs-item">
+                <img class="cs-stars" aria-hidden="true"
+                    src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Reviews/stars3.svg"
+                    decoding="async" alt="5 star review" width="189" height="24">
+
+                <p class="cs-item-text">
+                    Cooper's Asphalt LLC delivered outstanding service from start to
+                    finish. The team was professional, punctual, and clearly experienced
+                    in asphalt work. The job was completed efficiently with great
+                    attention to detail, and the final result looks strong and
+                    well-finished. I would definitely recommend Cooper's Asphalt LLC
+                    to anyone looking for reliable asphalt services.
+                </p>
+
+                <div class="cs-flex-group">
+                    <picture class="cs-picture">
+                        <img class="cs-profile"
+                            src="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/misc/icons8-facebook-48.png"
+                            decoding="async" alt="" width="50" height="50" aria-hidden="true">
+                    </picture>
+
+                    <span class="cs-name">
+                        Simmons Collins
+                        <span class="cs-job">Google Review</span>
+                    </span>
+                </div>
+            </li>
+
+            <li class="cs-item">
+                <img class="cs-stars" aria-hidden="true"
+                    src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Reviews/stars3.svg"
+                    decoding="async" alt="5 star review" width="189" height="24">
+
+                <p class="cs-item-text">
+                    I had called several local paving companies for estimates. Not one
+                    showed when they said they would except Cooper. They said they'd be
+                    at my house at 8:30 Saturday to provide an estimate, and at 8:30 I
+                    had my estimate. They told me they could do it Monday at 8:30. The
+                    full crew was here and did a fantastic job! I highly recommend them
+                    for your paving needs. They are a no-excuses professional team!
+                </p>
+
+                <div class="cs-flex-group">
+                    <picture class="cs-picture">
+                        <img class="cs-profile"
+                            src="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/misc/icons8-facebook-48.png"
+                            decoding="async" alt="" width="50" height="50" aria-hidden="true">
+                    </picture>
+
+                    <span class="cs-name">
+                        Don Orfield
+                        <span class="cs-job">Google Review</span>
+                    </span>
+                </div>
+            </li>
+
+            <li class="cs-item">
+                <img class="cs-stars" aria-hidden="true"
+                    src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Reviews/stars3.svg"
+                    decoding="async" alt="5 star review" width="189" height="24">
+
+                <p class="cs-item-text">
+                    We had an excellent experience with Cooper's Asphalt. They were
+                    professional, efficient, and the quality of the work exceeded our
+                    expectations. Our driveway looks fantastic, and the team made the
+                    whole process smooth and stress-free. Highly recommend!
+                </p>
+
+                <div class="cs-flex-group">
+                    <picture class="cs-picture">
+                        <img class="cs-profile"
+                            src="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/misc/icons8-facebook-48.png"
+                            decoding="async" alt="" width="50" height="50" aria-hidden="true">
+                    </picture>
+
+                    <span class="cs-name">
+                        Rachel Slaton
+                        <span class="cs-job">Google Review</span>
+                    </span>
+                </div>
+            </li>
+        </ul>
+
+        <!-- Row 3 -->
+        <ul class="cs-card-group">
+            <li class="cs-item">
+                <img class="cs-stars" aria-hidden="true"
+                    src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Reviews/stars3.svg"
+                    decoding="async" alt="5 star review" width="189" height="24">
+
+                <p class="cs-item-text">
+                    Cooper's did a great job paving and sealing our driveway and did so
+                    at a fair price. They had a great crew and were finished in just a
+                    few hours. Very happy with the result.
+                </p>
+
+                <div class="cs-flex-group">
+                    <picture class="cs-picture">
+                        <img class="cs-profile"
+                            src="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/misc/icons8-google-48.png"
+                            decoding="async" alt="" width="50" height="50" aria-hidden="true">
+                    </picture>
+
+                    <span class="cs-name">
+                        Dennis Watson
+                        <span class="cs-job">Google Review</span>
+                    </span>
+                </div>
+            </li>
+
+            <li class="cs-item">
+                <img class="cs-stars" aria-hidden="true"
+                    src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Reviews/stars3.svg"
+                    decoding="async" alt="5 star review" width="189" height="24">
+
+                <p class="cs-item-text">
+                    Just an honest guy, and that's hard to find. I've had him do my
+                    drive and the in-laws'. 10 out of 10.
+                </p>
+
+                <div class="cs-flex-group">
+                    <picture class="cs-picture">
+                        <img class="cs-profile"
+                            src="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/misc/icons8-google-48.png"
+                            decoding="async" alt="" width="50" height="50" aria-hidden="true">
+                    </picture>
+
+                    <span class="cs-name">
+                        Kickin' Bass
+                        <span class="cs-job">Google Review</span>
+                    </span>
+                </div>
+            </li>
+
+            <li class="cs-item">
+                <img class="cs-stars" aria-hidden="true"
+                    src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Reviews/stars3.svg"
+                    decoding="async" alt="5 star review" width="189" height="24">
+
+                <p class="cs-item-text">
+                    Very pleased with the driveway results, pricing, and communication
+                    with the workers and owner. Know that Cooper Asphalt cares about
+                    the quality of their work and customer satisfaction!
+                </p>
+
+                <div class="cs-flex-group">
+                    <picture class="cs-picture">
+                        <img class="cs-profile"
+                            src="https://cooperasphaltllc.nyc3.cdn.digitaloceanspaces.com/misc/icons8-google-48.png"
+                            decoding="async" alt="" width="50" height="50" aria-hidden="true">
+                    </picture>
+
+                    <span class="cs-name">
+                        Barbara Theesfeld
+                        <span class="cs-job">Google Review</span>
+                    </span>
+                </div>
+            </li>
+        </ul>
+    </div>
+</section>
+                                
 
     {% include 'sections/cta.html' %}
 

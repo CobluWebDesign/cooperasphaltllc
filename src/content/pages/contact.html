@@ -54,7 +54,20 @@ permalink: "/contact/"
 Have an asphalt project in mind? Tell us a little about your property and the work you need. Coopers Asphalt LLC provides residential and commercial paving throughout the Lehigh Valley, Poconos, and Northeast Pennsylvania. Free estimates, always.
                 </p>
             </div>
-            <form id="cs-form-240" name="Contact Form" method="post">
+            <form id="cs-form-240" name="Contact Form" method="post" data-netlify="true"
+                netlify-honeypot="bot-field">
+
+ <!-- Required by Netlify Forms -->
+    <input type="hidden" name="form-name" value="Contact Form">
+
+    <!-- Spam Protection -->
+    <p hidden>
+        <label>
+            Don't fill this out:
+            <input name="bot-field">
+        </label>
+    </p>
+
                 <label class="cs-label">
                     Name
                     <input class="cs-input" required type="text" id="name-240" name="name" placeholder="Name">
@@ -86,7 +99,7 @@ Have an asphalt project in mind? Tell us a little about your property and the wo
                     </picture>
                     <div class="cs-flex-group">
                         <span class="cs-header">Email</span>
-                        <a href="mailto:support@yourdomain.com" class="cs-link">coopersasphalt1979@yahoo.com</a>
+                        <a href="mailto:coopersasphalt1979@yahoo.com" class="cs-link">coopersasphalt1979@yahoo.com</a>
                     </div>
                 </li>
                 <li class="cs-li">
@@ -95,7 +108,7 @@ Have an asphalt project in mind? Tell us a little about your property and the wo
                     </picture>
                     <div class="cs-flex-group">
                         <span class="cs-header">Phone</span>
-                        <a href="tel:206-987-6543" class="cs-link">(610) 849-3671</a>
+                        <a href="tel:+16108493671" class="cs-link">(610) 849-3671</a>
                     </div>
                 </li>
                 <li class="cs-li">

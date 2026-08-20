@@ -17,7 +17,7 @@ module.exports = {
         instagram: "https://www.instagram.com/cooperasphaltpa.llc?fbclid=IwY2xjawTgxhdleHRuA2FlbQIxMABicmlkETE1a2RNckJKMmJ6akQwSE14c3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHk_tieBmw6873_77I-69gZ2XAXi54CJToRClh6txBp44HWJgT2yV664QGocN_aem_tULETGsMmXbwMyiCTda8PQ",
     },
     //! Make sure you include the file protocol (e.g. https://) and that NO TRAILING SLASH is included
-    domain: "https://www.cooperasphatllc.com",
+    domain: "https://www.cooperasphaltllc.com",
     // Passing the isProduction variable for use in HTML templates
     isProduction: process.env.ELEVENTY_ENV === "PROD",
 };

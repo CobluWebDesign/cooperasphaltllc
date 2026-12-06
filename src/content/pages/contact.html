@@ -80,10 +80,18 @@ Have an asphalt project in mind? Tell us a little about your property and the wo
                     Phone
                     <input class="cs-input" required type="text" id="phone-240" name="phone" placeholder="Phone">
                 </label>
-                <label class="cs-label">
-                    How Did You Find Us
-                    <input class="cs-input" type="text" id="find-240" name="find-us" placeholder="How did you find us?">
-                </label>
+                <label class="cs-label" for="service-240">
+    Service Needed
+    <select class="cs-input" id="service-240" name="service" required>
+        <option value="" selected disabled>Select a service</option>
+        <option value="Driveway Paving">Asphalt Paving</option>
+        <option value="Commercial Parking Lot Paving">Sealcoating</option>
+        <option value="Asphalt Repairs">Tar & Chip</option>
+        <option value="Sealcoating">Asphalt Millings</option>
+        <option value="Sealcoating">Residential Paving</option>
+        <option value="Sealcoating">Commercial Paving</option>
+    </select>
+</label>
                 <label class="cs-label cs-label-message">
                     Message
                     <textarea class="cs-input cs-textarea" required name="Message" id="message-240" placeholder="Write message..."></textarea>
